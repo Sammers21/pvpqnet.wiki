@@ -1,12 +1,12 @@
 ## General
 
-Obs widget is a tool for streamers thats shows shuffle cr and rating for every shuffle spec the streamer plays. Example from [Meepmonk](https://www.twitch.tv/meepmonkmw) stream:
+Obs widget is a tool for streamers thats shows shuffle cr and rating for every shuffle spec the streamer plays. Example from [Meepmonk](https://www.twitch.tv/meepmonkmw) and [Lontar](https://www.twitch.tv/lontartv) stream:
 
 <img width="203" alt="image" src="https://github.com/Sammers21/pvpqnet/assets/16746106/a8fe8e1b-d055-481e-b71f-23360a69366e">
 <img width="203" alt="image" src="https://github.com/Sammers21/pvpqnet/assets/16746106/143d511f-8b5f-454a-8db7-6d1a0ffd2d2f">
 
 
-The widget is free to use by everyone who want to.
+The widget is highly customizeable is free to use by everyone who want to.
 
 ## How to use
 
