@@ -12,6 +12,8 @@ The widget is free to use by everyone who want to.
 2. URL `<URL TO YOUR CHAR ON PVPQ>/obs-widget?style=chips-ranks-rating&layout=vertical` + options
 3. CUSTOM CSS: `body { background-color: rgba(0,0,0,0.9); background-image:none; margin: 0px auto; overflow: hidden; }`
 
+Tip: if you need a transparect background you can use CUSTOM CSS: `body { background-color: rgba(0,0,0,0); background-image:none; margin: 0px auto; overflow: hidden; }`
+
 ## URL options
 
 * `style` - the style of the widget. Variants: `simple-text`, `chips-ranks`, `chips-ranks-rating`. Default: `simple-text`
